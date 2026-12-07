@@ -254,21 +254,9 @@ create_all clean="true":
     # List of models to process
     models=(
         LatitudeGames/Equinox-31B
-        Qwen/Qwen3-Coder-Next
-        zed-industries/zeta-2
         zed-industries/zeta-2.1
-        google/gemma-4-E2B
-        google/gemma-4-E2B-it
-        google/gemma-4-E4B
-        google/gemma-4-E4B-it
-        google/gemma-4-12B
-        google/gemma-4-12B-it
-        google/gemma-4-26B-A4b
-        google/gemma-4-26B-A4b-it
-        google/gemma-4-31B
-        google/gemma-4-31B-it
-        nex-agi/Nex-N2-mini
-        nex-agi/Nex-N2-Pro
+        Qwen/Qwen3.8-27B
+        Qwen/Qwen3.8-Flash-Next
     )
     for model in "${models[@]}"; do
         echo "Processing model: $model"
